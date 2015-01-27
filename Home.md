@@ -2,18 +2,11 @@ Welcome to the isometric-city-generator-ruby wiki!
 
 TODO:
 
-* Move Perlin specifics out of IsometricFactory
-* CityFactory < PerlinFactory
-* Add rotation
-  * views = west_south, north_west, east_north, south_east
-  * cardinal directions
-    * north = Y..0
-    * south = 0..Y
-    * east = X..0
-    * west = 0..X
-  * rotate features
-  * view.to_s.split('_').map! {|x| x.to_sym}
+* Fix rotation
+* Make rotation tests
+* Fix building colors (get_perlin_value is bugged, maybe some sort of key can be used to get more unique values)
+* get_perlin_value_key(x, y, key) => get_perlin_value(x, y) % key.to_i
+* Add update_input method into game.rb, will include all input related updates
 * Features
-  * get_features(x, y, z) => returns {:north => :feature, :south => :feature, :east => :feature, :west => :features}
-  * get_perlin_value(x, y, z)
+  * get_features(x, y, z) => returns {:north => :feature, :south => :feature, :east => :feature, :west => :feature}
 
